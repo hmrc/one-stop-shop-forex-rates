@@ -4,9 +4,10 @@ import sbt.*
 object AppDependencies {
 
   private val pekkoVersion = "1.6.0"
+  private val bootstrapVersion = "10.9.0"
 
   val compile = Seq(
-    "uk.gov.hmrc"             %% "bootstrap-backend-play-30"  % "10.7.0",
+    "uk.gov.hmrc"             %% "bootstrap-backend-play-30"  % bootstrapVersion,
     ("io.github.samueleresca"  %% "pekko-quartz-scheduler"     % "1.3.0-pekko-1.1.x")
       .exclude("com.mchange", "c3p0")
       .exclude("com.mchange", "mchange-commons-java"),
@@ -18,7 +19,7 @@ object AppDependencies {
   )
 
   val test = Seq(
-    "uk.gov.hmrc"             %% "bootstrap-test-play-30"     % "10.7.0",
+    "uk.gov.hmrc"             %% "bootstrap-test-play-30"     % bootstrapVersion,
     "com.vladsch.flexmark"    %  "flexmark-all"               % "0.64.8",
     "org.scalatest"           %% "scalatest"                  % "3.2.19",
     "org.playframework"       %% "play-test"                  % PlayVersion.current,
