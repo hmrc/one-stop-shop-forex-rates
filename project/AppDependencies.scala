@@ -4,7 +4,7 @@ import sbt.*
 object AppDependencies {
 
   private val pekkoVersion = "1.6.0"
-  private val bootstrapVersion = "10.9.0"
+  private val bootstrapVersion = "10.10.0"
 
   val compile = Seq(
     "uk.gov.hmrc"             %% "bootstrap-backend-play-30"  % bootstrapVersion,
